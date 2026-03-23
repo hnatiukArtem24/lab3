@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>міні проекти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="app-section">
+            <h1>Список задач 📝</h1>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Що потрібно зробити?">
+                <button id="addBtn">Додати</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <hr>
+
+        <section class="app-section">
+            <h1>Генератор паролів 🔐</h1>
+            <div class="generator">
+                <div class="password-box">
+                    <input type="text" id="passwordResult" readonly placeholder="Пароль">
+                    <button id="copyBtn">Копіювати</button>
+                </div>
+                
+                <div class="range-container">
+                    <input type="range" id="passLength" min="4" max="24" value="14">
+                    <span id="lengthVal">14</span>
+                </div>
+
+                <div class="options-grid">
+                    <label class="option">
+                        <input type="checkbox" id="lowercaseCb" checked>
+                        <span>a-z</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" id="uppercaseCb" checked>
+                        <span>A-Z</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" id="digitsCb" checked>
+                        <span>0-9</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" id="specialsCb" checked>
+                        <span>!@$#%</span>
+                    </label>
+                </div>
+                <button id="generateBtn" class="main-btn">Генерувати</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
